@@ -1,0 +1,26 @@
+/* Write a program to print numbers from 1 to N in normal order and then in reverse order, all in the same line, separated by a space.
+Input Format
+
+A single integer N  */
+
+//code
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
+        Scanner sc = new Scanner(System.in);
+        int A = sc.nextInt();
+        for(int i=1;i<=A;i++)
+        {
+            System.out.print(i+" ");
+        }
+        for(int j=A;j>0;j--)
+        {
+            System.out.print(j+" ");
+        }
+    }
+}

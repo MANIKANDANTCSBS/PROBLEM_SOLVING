@@ -1,0 +1,41 @@
+/*
+
+A Spy Number is a number whose sum of digits is equal to the product of its digits.
+Write a program to check if a given number N is a Spy Number.
+Input Format
+
+A single integer N  */
+
+//code
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
+        Scanner sc = new Scanner(System.in);
+        int A = sc.nextInt();
+        int rev=0;
+        int sum=0;
+        int pro =1;
+        while(A>0)
+        {
+            rev = A%10;
+            sum = sum+rev;
+            pro = pro*rev;
+            A = A/10;
+            
+        }
+        if(sum ==pro)
+        {
+            System.out.println("Spy Number");
+        }
+        else
+        {
+            System.out.println("Not a Spy Number");
+        }
+        sc.close();
+    }
+}

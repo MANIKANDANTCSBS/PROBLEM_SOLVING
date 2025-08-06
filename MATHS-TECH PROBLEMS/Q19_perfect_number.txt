@@ -1,0 +1,37 @@
+/*  A perfect number is a positive integer that is equal to the sum of its proper divisors (excluding itself).
+Write a program to check if a given number N is a perfect number.
+Input Format
+
+A single integer N
+*/
+
+//code
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
+        Scanner sc = new Scanner(System.in);
+        int N = sc.nextInt();
+        int count =0;
+        for(int i=1;i<N;i++)
+        {
+            if(N%i ==0)
+            {
+                count = count+i;
+            }
+        }
+        if(count == N)
+        {
+            System.out.println("Perfect Number");
+        }
+        else
+        {
+            System.out.println("Not a Perfect Number");
+        }
+        sc.close();
+    }
+}

@@ -1,0 +1,53 @@
+/* You are given the lengths of three sides of a triangle. Your task is to determine the type of the triangle based on the lengths:
+Equilateral Triangle: All three sides are equal
+Isosceles Triangle: Exactly two sides are equal
+Scalene Triangle: All three sides are different
+Also, before checking the type, ensure the sides can actually form a valid triangle.
+A valid triangle satisfies the triangle inequality:
+a + b > c
+b + c > a
+c + a > b
+If the sides do not form a valid triangle, print:
+Not a valid triangle
+Input Format
+
+Three integers a, b, and c — lengths of the sides */
+
+//code
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = sc.nextInt();
+        int d =a+b;
+        int e = b+c;
+        int f =c+a;
+        if(d>c && e>a && f>b)
+        {
+            if(a == b && a ==c)
+            {
+                System.out.println("Equilateral Triangle");
+            }
+            else if(b==a && a !=c )
+                {
+                    System.out.println("Isosceles Triangle");
+                }
+            else
+           {
+            System.out.println("Scalene Triangle");
+           }
+        }
+        else
+        {
+            System.out.println("Not a valid triangle");
+        }
+    
+}
+}

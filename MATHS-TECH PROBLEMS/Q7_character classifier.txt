@@ -1,0 +1,38 @@
+/* You are given a single character. Your task is to determine and print whether the character is:
+an uppercase alphabet
+a lowercase alphabet
+a digit
+a special character
+Input Format
+
+A single character ch */
+
+//code
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
+        Scanner sc = new Scanner(System.in);
+        char s = sc.next().charAt(0);
+        if(s>=65 && s<=90)
+        {
+            System.out.println("Uppercase Alphabet");
+        }
+        else if(s>=97 && s<=127)
+        {
+            System.out.println("Lowercase Alphabet");
+        }
+        else if(s>=48 && s<=57)
+        {
+            System.out.println("Digit");
+        }
+        else
+        {
+            System.out.println("Special Character");
+        }
+    }
+}

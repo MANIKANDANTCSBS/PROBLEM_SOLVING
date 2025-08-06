@@ -1,0 +1,27 @@
+/* Write a program to check whether the given number is even or odd.
+Input Format
+
+A single integer n  */
+
+//code
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
+        Scanner sc = new Scanner(System.in);
+        int A =sc.nextInt();
+        if(A%2 ==0)
+        {
+            System.out.println("Even");
+        }
+        else
+        {
+            System.out.println("Odd");
+        }
+        sc.close();
+    }
+}
